@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Tavern Marbella//Whos In//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:The Tavern Marbella - Who's In
+X-WR-CALDESC:Members who plan to be at The Tavern, Marbella. Plans can cha
+ nge.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:af3055a19e0d3032@tavern-marbella.github.io
+DTSTAMP:20261219T131504Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Bob (Marbella) is in
+LOCATION:The Tavern\, Calle del Peral 7\, 29601 Marbella
+DESCRIPTION:Bob (Marbella) plans to be at The Tavern. Nottingham Forest v 
+ Everton 15:00. Plans can change.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
