@@ -301,7 +301,7 @@
     <p class="kicker" style="color:var(--brass-light)">Fixtures</p>
     <h2 class="title">Everton, on your phone</h2>
     <p class="measure" style="color:var(--parchment-dim); font-size:17px;">Subscribe once and every Everton game we show appears in your phone's calendar, with the right local time and a reminder an hour before kick-off. When a kick-off moves, your calendar updates itself. Times below are Spain time.</p>
-    <p><a class="cta" id="subscribe" href="tavern-everton.ics">Subscribe on your phone</a></p>
+    <p><a class="cta" id="subscribe" href="tavern-fixtures.ics">Subscribe on your phone</a></p>
     <p class="note" id="subnote">Tap the button on an iPhone and choose Subscribe. Times can change when games are picked for TV, so please check with the bar.</p>
     <div class="fxlist"><div class="fx"><span class="fx-d">Sun 20 Dec</span><span class="fx-m">Nottingham Forest v Everton<small>Premier League</small></span><span class="fx-t">15:00</span></div><div class="fx"><span class="fx-d">Sat 26 Dec</span><span class="fx-m">Everton v Sunderland<small>Premier League</small></span><span class="fx-t">16:00</span></div><div class="fx"><span class="fx-d">Tue 29 Dec</span><span class="fx-m">Everton v Manchester City<small>Premier League</small></span><span class="fx-t">21:15</span></div><div class="fx"><span class="fx-d">Fri 1 Jan</span><span class="fx-m">Leeds United v Everton<small>Premier League</small></span><span class="fx-t">21:00</span></div><div class="fx"><span class="fx-d">Tue 5 Jan</span><span class="fx-m">Everton v Aston Villa<small>Premier League</small></span><span class="fx-t">20:30</span></div><div class="fx"><span class="fx-d">Fri 8 Jan</span><span class="fx-m">Wolverhampton Wanderers v Everton<small>FA Cup</small></span><span class="fx-t">20:30</span></div><div class="fx"><span class="fx-d">Tue 12 Jan</span><span class="fx-m">Everton v Manchester City<small>EFL Cup</small></span><span class="fx-t">16:00</span></div><div class="fx"><span class="fx-d">Sat 16 Jan</span><span class="fx-m">Coventry City v Everton<small>Premier League</small></span><span class="fx-t">13:30</span></div><div class="fx"><span class="fx-d">Sun 24 Jan</span><span class="fx-m">Everton v Brentford<small>Premier League</small></span><span class="fx-t">15:00</span></div><div class="fx"><span class="fx-d">Sat 30 Jan</span><span class="fx-m">Liverpool v Everton<small>Premier League · derby</small></span><span class="fx-t">13:30</span></div><div class="fx"><span class="fx-d">Tue 2 Feb</span><span class="fx-m">Manchester City v Everton<small>EFL Cup</small></span><span class="fx-t">17:00 (TBC)</span></div><div class="fx"><span class="fx-d">Sat 6 Feb</span><span class="fx-m">Everton v Newcastle United<small>Premier League</small></span><span class="fx-t">16:00 (TBC)</span></div><div class="fx"><span class="fx-d">Wed 10 Feb</span><span class="fx-m">Everton v Leeds United<small>Premier League</small></span><span class="fx-t">21:00 (TBC)</span></div></div>
   </div>
@@ -423,7 +423,7 @@
   var a=document.getElementById('subscribe');
   if(location.protocol.indexOf('http')===0){
     var base=location.href.split('#')[0].replace(/[^\/]*$/,'');
-    a.href='webcal://'+(base+'tavern-everton.ics').replace(/^https?:\/\//,'');
+    a.href='webcal://'+(base+'tavern-fixtures.ics').replace(/^https?:\/\//,'');
   }
   var KEY='tavern-board', list=document.getElementById('boardlist');
   function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}
