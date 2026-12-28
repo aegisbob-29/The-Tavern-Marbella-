@@ -114,15 +114,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tavern-everton-7@prototype.invalid
-DTSTAMP:20261219T140430Z
-DTSTART:20270112T150000Z
-DTEND:20270112T170000Z
+DTSTAMP:20261228T130000Z
+SEQUENCE:1
+DTSTART:20270112T200000Z
+DTEND:20270112T220000Z
 SUMMARY:⚽ Everton v Manchester City
 LOCATION:The Tavern\, Calle del Peral 7\, 29601 Marbella
-DESCRIPTION:EFL Cup. Kick-off 16:00 Spain time (15:00 UK).\nThe Tavern\, C
- alle del Peral 7\, Marbella. Tel +34 952 77 28 14.\nCup game: please chec
- k with the bar that it will be shown.\nPrototype: dates and times can cha
- nge. Please check with the bar.
+DESCRIPTION:EFL Cup. Kick-off 21:00 Spain time (20:00 UK).\nThe Tavern\, 
+ Calle del Peral 7\, Marbella. Tel +34 952 77 28 14.\nCup game: please ch
+ eck with the bar that it will be shown.\nPrototype: dates and times can 
+ change. Please check with the bar.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -187,16 +188,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tavern-everton-11@prototype.invalid
-DTSTAMP:20261219T140430Z
-DTSTART:20270202T160000Z
-DTEND:20270202T180000Z
-SUMMARY:⚽ Manchester City v Everton [time TBC]
+DTSTAMP:20261228T130000Z
+SEQUENCE:1
+DTSTART:20270204T200000Z
+DTEND:20270204T220000Z
+SUMMARY:⚽ Manchester City v Everton
 LOCATION:The Tavern\, Calle del Peral 7\, 29601 Marbella
-DESCRIPTION:EFL Cup. Kick-off 17:00 Spain time (16:00 UK).\nThe Tavern\, C
- alle del Peral 7\, Marbella. Tel +34 952 77 28 14.\nCup game: please chec
- k with the bar that it will be shown.\nKick-off time not yet confirmed.\n
- Prototype: dates and times can change. Please check with the bar.
-STATUS:TENTATIVE
+DESCRIPTION:EFL Cup. Kick-off 21:00 Spain time (20:00 UK).\nThe Tavern\, 
+ Calle del Peral 7\, Marbella. Tel +34 952 77 28 14.\nCup game: please ch
+ eck with the bar that it will be shown.\nPrototype: dates and times can 
+ change. Please check with the bar.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -206,16 +208,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tavern-everton-12@prototype.invalid
-DTSTAMP:20261219T140430Z
-DTSTART:20270206T150000Z
-DTEND:20270206T170000Z
-SUMMARY:⚽ Everton v Newcastle United [time TBC]
+DTSTAMP:20261228T130000Z
+SEQUENCE:1
+DTSTART:20270207T140000Z
+DTEND:20270207T160000Z
+SUMMARY:⚽ Everton v Newcastle United
 LOCATION:The Tavern\, Calle del Peral 7\, 29601 Marbella
-DESCRIPTION:Premier League. Kick-off 16:00 Spain time (15:00 UK).\nThe Tav
- ern\, Calle del Peral 7\, Marbella. Tel +34 952 77 28 14.\nKick-off time 
- not yet confirmed.\nPrototype: dates and times can change. Please check w
- ith the bar.
-STATUS:TENTATIVE
+DESCRIPTION:Premier League. Kick-off 15:00 Spain time (14:00 UK).\nThe Ta
+ vern\, Calle del Peral 7\, Marbella. Tel +34 952 77 28 14.\nPrototype: d
+ ates and times can change. Please check with the bar.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -225,16 +227,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tavern-everton-13@prototype.invalid
-DTSTAMP:20261219T140430Z
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
-SUMMARY:⚽ Everton v Leeds United [time TBC]
+DTSTAMP:20261228T130000Z
+SEQUENCE:1
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:⚽ Everton v Leeds United
 LOCATION:The Tavern\, Calle del Peral 7\, 29601 Marbella
-DESCRIPTION:Premier League. Kick-off 21:00 Spain time (20:00 UK).\nThe Tav
- ern\, Calle del Peral 7\, Marbella. Tel +34 952 77 28 14.\nKick-off time 
- not yet confirmed.\nPrototype: dates and times can change. Please check w
- ith the bar.
-STATUS:TENTATIVE
+DESCRIPTION:Premier League. Kick-off 20:30 Spain time (19:30 UK).\nThe Ta
+ vern\, Calle del Peral 7\, Marbella. Tel +34 952 77 28 14.\nPrototype: d
+ ates and times can change. Please check with the bar.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

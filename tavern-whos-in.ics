@@ -18,16 +18,4 @@ DESCRIPTION:Bob (Marbella) plans to be at The Tavern around 15:00. Notting
  ham Forest v Everton. Plans can change.
 TRANSP:TRANSPARENT
 END:VEVENT
-BEGIN:VEVENT
-UID:tavern-closed-2026-12-21@tavern-marbella.github.io
-DTSTAMP:20261219T140058Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261228
-SUMMARY:The Tavern CLOSED / CERRADO / STENGT (21-27 Dec)
-LOCATION:The Tavern\, Calle del Peral 7\, 29601 Marbella
-DESCRIPTION:The Tavern is closed from 21 December to 27 December inclusive
- . / Cerrado del 21 al 27 de diciembre\, ambos incluidos. / Stengt fra 21.
-  til 27. desember\, begge dager inkludert.
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
